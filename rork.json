@@ -1,0 +1,20 @@
+{
+  "$schema": "https://rork.com/schema/rork.json",
+  "apps": [
+    {
+      "name": "W84Rain",
+      "path": "ios-weather",
+      "framework": "swift",
+      "settings": {
+        "displayName": "W84Rain",
+        "iosBundleId": "com.richardkalman.w84rain",
+        "swiftSibling": false
+      }
+    },
+    {
+      "name": "Weather Android",
+      "path": "android-weather",
+      "framework": "kotlin"
+    }
+  ]
+}
